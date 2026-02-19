@@ -1,0 +1,341 @@
+{
+  "meta": {
+    "totalDuration": "180s (5400 frames @ 30fps)",
+    "language": "zh-CN",
+    "voiceStyle": "自信、从容、偏快但清晰，像一位技术创始人做路演",
+    "ttsRecommendation": "MiniMax TTS 或 ElevenLabs 中文语音",
+    "avgWordsPerSecond": 4,
+    "notes": [
+      "每句话末尾留 0.3-0.5s 气口",
+      "数字读法：$73.7亿 → '七十三点七亿美元'",
+      "英文词保持英文发音：Jarvis, Triage, Claude Code, OpenClaw"
+    ]
+  },
+
+  "scenes": [
+    {
+      "sceneId": "scene-01-hook",
+      "sceneTitle": "Hook: 一个场景",
+      "effectiveDuration": "19.5s (frames 0-584)",
+      "segments": [
+        {
+          "segmentId": "hook-time",
+          "frameRange": "0-89",
+          "duration": "3s",
+          "narration": "",
+          "note": "【静音】只有打字机音效。让观众先看到画面，建立好奇心。"
+        },
+        {
+          "segmentId": "hook-persona",
+          "frameRange": "90-209",
+          "duration": "4s",
+          "narration": "早上八点一刻，小林戴着 AR 眼镜出门，走在去地铁站的路上。",
+          "note": "语速偏慢、叙事感强，像在讲故事的开头。"
+        },
+        {
+          "segmentId": "hook-terminal",
+          "frameRange": "210-389",
+          "duration": "6s",
+          "narration": "与此同时，Claude Code 已经完成了他昨晚交代的 JWT 迁移方案——七步实施计划，包含数据库变更、中间件重构、部署策略。有两个关键决策需要他拍板。",
+          "note": "语速加快，配合终端行逐行出现。"
+        },
+        {
+          "segmentId": "hook-hud",
+          "frameRange": "390-479",
+          "duration": "3s",
+          "narration": "AR 眼镜上弹出提示：Token 存储方案，Cookie 还是 LocalStorage？他说了一个字——",
+          "note": "语速中等，制造悬念。"
+        },
+        {
+          "segmentId": "hook-punchline",
+          "frameRange": "480-584",
+          "duration": "3.5s",
+          "narration": "「Cookie。」全程两分钟，甚至没有掏出手机。这，就是 Jarvis Mode。",
+          "note": "先是模仿小林的语气说 'Cookie'，然后切换到自信的 pitch 腔。'这就是 Jarvis Mode' 要有力量感。"
+        }
+      ]
+    },
+
+    {
+      "sceneId": "scene-02-problem",
+      "sceneTitle": "痛点：AI 很强，但被屏幕困住了",
+      "effectiveDuration": "20s (frames 585-1184)",
+      "segments": [
+        {
+          "segmentId": "problem-title",
+          "frameRange": "0-59",
+          "duration": "2s",
+          "narration": "这里有一个悖论——",
+          "note": "短促有力，引出下文。"
+        },
+        {
+          "segmentId": "problem-stats",
+          "frameRange": "60-239",
+          "duration": "6s",
+          "narration": "AI 编程市场 73.7 亿美元，Copilot 生成 46% 代码。但开发者每天三四成时间不在屏幕前。",
+          "note": "数字逐个配合 count-up 动画读出。"
+        },
+        {
+          "segmentId": "problem-comparison",
+          "frameRange": "240-419",
+          "duration": "6s",
+          "narration": "审批代码方案，屏幕前 20 分钟，语音加 AR 只要 2 分钟。信息压缩层完全缺失。",
+          "note": "配合表格逐行出现的节奏，每行对比时稍作停顿。"
+        },
+        {
+          "segmentId": "problem-hardware",
+          "frameRange": "420-599",
+          "duration": "6s",
+          "narration": "硬件已就绪。AR 眼镜出货量增长 110%，但 AR 上的 AI 决策软件几乎不存在。",
+          "note": "'几乎不存在' 要重读，强调市场空白。"
+        }
+      ]
+    },
+
+    {
+      "sceneId": "scene-03-solution",
+      "sceneTitle": "解决方案：Jarvis Triage",
+      "effectiveDuration": "18s (frames 1185-1724)",
+      "segments": [
+        {
+          "segmentId": "solution-title",
+          "frameRange": "0-89",
+          "duration": "3s",
+          "narration": "所以我们做了 Jarvis Triage——AI 的信息压缩引擎。把复杂的 AI 输出，变成语音加 AR HUD。",
+          "note": "'Jarvis Triage' 要读得清晰有力。"
+        },
+        {
+          "segmentId": "solution-flow",
+          "frameRange": "90-269",
+          "duration": "6s",
+          "narration": "AI Agent 输出经过 Jarvis Triage 分级压缩，变成 30 秒语音和 4 行 HUD 显示。",
+          "note": "配合流程图节点逐步出现的节奏。"
+        },
+        {
+          "segmentId": "solution-triage-levels",
+          "frameRange": "270-479",
+          "duration": "7s",
+          "narration": "核心是五级分诊。Level 0 静默执行。Level 1 一句话通知。Level 2 快速选项。Level 3 上下文决策。Level 4 最关键——串行审批流，一步步带你走完。",
+          "note": "每个 Level 配合条形图展开，节奏递进加快，到 Level 4 时强调。"
+        }
+      ]
+    },
+
+    {
+      "sceneId": "scene-04-how-it-works",
+      "sceneTitle": "杀手级功能：Level 4 串行决策流",
+      "effectiveDuration": "20s (frames 1725-2324)",
+      "segments": [
+        {
+          "segmentId": "demo-title",
+          "frameRange": "0-59",
+          "duration": "2s",
+          "narration": "我们的杀手级功能——Level 4 串行决策流。",
+          "note": "简短有力，引出下一段。"
+        },
+        {
+          "segmentId": "demo-steps",
+          "frameRange": "60-419",
+          "duration": "12s",
+          "narration": "你在走路，AI 给了 7 步迁移方案。Jarvis Triage 做四件事：结构提取，每步压缩成一句话；决策点提取，给出选项；风险标记；串行审批——一次一个决策，语音回答自动推进。",
+          "note": "四个步骤配合卡片逐个展开。每个步骤之间有微停顿。第四步要重点强调。"
+        },
+        {
+          "segmentId": "demo-tech-highlight",
+          "frameRange": "420-599",
+          "duration": "6s",
+          "narration": "而且这一切都是纯 Prompt 驱动的。零代码、即插即用。一行命令就能安装到 OpenClaw。随 AI 模型升级自动增强，社区可以贡献改进。",
+          "note": "配合代码打字效果和 badge 动画。语气轻松自信。"
+        }
+      ]
+    },
+
+    {
+      "sceneId": "scene-05-ecosystem",
+      "sceneTitle": "生态位：OpenClaw 的感知层",
+      "effectiveDuration": "18s (frames 2325-2864)",
+      "segments": [
+        {
+          "segmentId": "ecosystem-openclaw",
+          "frameRange": "0-119",
+          "duration": "4s",
+          "narration": "OpenClaw——14.5 万 Stars，50 多个集成通道。",
+          "note": "数字配合 count-up 读出，语气兴奋。"
+        },
+        {
+          "segmentId": "ecosystem-architecture",
+          "frameRange": "120-359",
+          "duration": "8s",
+          "narration": "在 OpenClaw 生态里：上层是 AI 模型，中间是 Jarvis Triage 信息压缩层——这是我们，下面是语音和 AR 输出，底层是 50 多个渠道集成。",
+          "note": "配合分层架构图逐层构建，自上而下描述。在 'Jarvis Triage 信息压缩层' 时重读。"
+        },
+        {
+          "segmentId": "ecosystem-advantages",
+          "frameRange": "360-479",
+          "duration": "4s",
+          "narration": "MIT 开源、50 多集成、模型无关、14.5 万 Stars 社区。这是我们的生态优势。",
+          "note": "快速列举，配合 grid pop-in 节奏。"
+        }
+      ]
+    },
+
+    {
+      "sceneId": "scene-06-market",
+      "sceneTitle": "市场与机会",
+      "effectiveDuration": "20s (frames 2865-3464)",
+      "segments": [
+        {
+          "segmentId": "market-title",
+          "frameRange": "0-59",
+          "duration": "2s",
+          "narration": "三个正在爆发的市场，在同一个交汇点相遇。",
+          "note": "简短有力，引出 Venn 图。"
+        },
+        {
+          "segmentId": "market-venn",
+          "frameRange": "60-299",
+          "duration": "8s",
+          "narration": "AI Agent 78.4 亿，增长 46%。语音 AI 183.9 亿，增长 22%。AR 眼镜 24.6 亿，增长 24%。Jarvis Mode 就在三者交汇处，没有现有产品覆盖这三个领域。",
+          "note": "三个数字配合三个圆逐个展开，中心高亮时语气加强。"
+        },
+        {
+          "segmentId": "market-timing",
+          "frameRange": "300-449",
+          "duration": "5s",
+          "narration": "为什么是现在？Claude Code 五个月 4 亿年化收入，语音延迟低于 100 毫秒，Even G1 已可日常佩戴。",
+          "note": "三个信号配合卡片滑入，节奏紧凑。"
+        },
+        {
+          "segmentId": "market-users",
+          "frameRange": "450-599",
+          "duration": "5s",
+          "narration": "我们的目标用户：技术创始人、远程开发者、On-Call 工程师、AR 早期采用者——从百万级到千万级的用户群体。",
+          "note": "快速列举，配合 persona pop-in。"
+        }
+      ]
+    },
+
+    {
+      "sceneId": "scene-07-roadmap",
+      "sceneTitle": "产品路线图",
+      "effectiveDuration": "17s (frames 3465-3974)",
+      "segments": [
+        {
+          "segmentId": "roadmap-title",
+          "frameRange": "0-59",
+          "duration": "2s",
+          "narration": "路线图分四个阶段。",
+          "note": "简短引出。"
+        },
+        {
+          "segmentId": "roadmap-timeline",
+          "frameRange": "60-359",
+          "duration": "10s",
+          "narration": "Phase 0 已完成——五级分诊加 Level 4 审批流。Phase 1——语音引擎，延迟低于 100 毫秒。Phase 2——AR HUD，对接 Even G1。Phase 3——完整 SDK，社区插件生态。",
+          "note": "配合时间线逐段绘制和卡片弹入。Phase 0 用过去时，其他用将来时。"
+        },
+        {
+          "segmentId": "roadmap-milestones",
+          "frameRange": "360-509",
+          "duration": "5s",
+          "narration": "关键里程碑：审批成功率超 90%，端到端延迟低于 3 秒，步行完成审批。",
+          "note": "快速列举，语气坚定。"
+        }
+      ]
+    },
+
+    {
+      "sceneId": "scene-08-business-model",
+      "sceneTitle": "商业模式",
+      "effectiveDuration": "16s (frames 3975-4454)",
+      "segments": [
+        {
+          "segmentId": "biz-title",
+          "frameRange": "0-59",
+          "duration": "2s",
+          "narration": "商业模式——从开源到 SaaS 到硬件合作。",
+          "note": "概括式引出。"
+        },
+        {
+          "segmentId": "biz-phases",
+          "frameRange": "60-239",
+          "duration": "6s",
+          "narration": "前两个阶段纯开源，建立社区口碑。Phase 2 开始 SaaS 增值——语音和 AR 的云端服务收费。Phase 3 以后，深度绑定 AR 生态，和硬件厂商合作。",
+          "note": "配合三阶段箭头流。"
+        },
+        {
+          "segmentId": "biz-pricing",
+          "frameRange": "240-479",
+          "duration": "8s",
+          "narration": "免费版核心分诊永远免费。Pro 版 9.9 美元含语音和分析。团队版 29.9 美元含协作流转。企业版私有部署。",
+          "note": "配合定价卡片从底部生长。Pro 版重点强调（推荐）。"
+        }
+      ]
+    },
+
+    {
+      "sceneId": "scene-09-competition",
+      "sceneTitle": "竞争分析",
+      "effectiveDuration": "16s (frames 4455-4934)",
+      "segments": [
+        {
+          "segmentId": "comp-title",
+          "frameRange": "0-59",
+          "duration": "2s",
+          "narration": "为什么现有方案不够？",
+          "note": "反问式引出。"
+        },
+        {
+          "segmentId": "comp-matrix",
+          "frameRange": "60-269",
+          "duration": "7s",
+          "narration": "Copilot 强但绑屏幕。Siri 不懂代码。Slack Bot 没有信息压缩。Cursor 限于桌面。Jarvis Triage 不同——把 AI 输出通过语音和 AR 交付。",
+          "note": "每行配合竞对逐行展开。到 Jarvis Triage 时语气转为正面肯定。"
+        },
+        {
+          "segmentId": "comp-moats",
+          "frameRange": "270-479",
+          "duration": "7s",
+          "narration": "四重护城河：五级分诊独创设计、OpenClaw 14.5 万 Stars 网络效应、Prompt 场景积累、中文优先——硅谷忽视的市场。",
+          "note": "四个护城河配合图标弹入，每个之间有微停顿。"
+        }
+      ]
+    },
+
+    {
+      "sceneId": "scene-10-vision",
+      "sceneTitle": "愿景：让 AI 从屏幕中解放出来",
+      "effectiveDuration": "20s (frames 4935-5399)",
+      "segments": [
+        {
+          "segmentId": "vision-convergence",
+          "frameRange": "0-179",
+          "duration": "6s",
+          "narration": "我们站在一个历史性的交汇点。AI Agent 足够聪明了，语音 AI 足够自然了，AR 设备足够轻便了。缺少的，只是一个连接器。",
+          "note": "三力汇聚时语速渐慢，到 '缺少的只是一个连接器' 时放慢，有力量感。"
+        },
+        {
+          "segmentId": "vision-quote",
+          "frameRange": "180-359",
+          "duration": "6s",
+          "narration": "不是盯着屏幕等 AI，而是 AI 跟着你走。在你需要的时刻，用最少的信息，帮你做最关键的决策。",
+          "note": "这是全片最重要的一句话。语速慢，字字清晰，情感饱满。配合逐字显示。"
+        },
+        {
+          "segmentId": "vision-cta",
+          "frameRange": "360-479",
+          "duration": "4s",
+          "narration": "Jarvis Mode。开源，语音优先，AR 原生。现在就可以在 GitHub 上体验。",
+          "note": "坚定、自信、收尾。"
+        },
+        {
+          "segmentId": "vision-end",
+          "frameRange": "480-599",
+          "duration": "4s",
+          "narration": "Walk and Code, Walk and Decide.",
+          "note": "【英文】低沉有力，尾音稍拖。之后静音淡出。"
+        }
+      ]
+    }
+  ]
+}

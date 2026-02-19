@@ -1,0 +1,28 @@
+{
+  "name": "jarvis-video",
+  "version": "1.0.0",
+  "description": "Jarvis Mode BP Video - Remotion",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts JarvisVideo out/jarvis-mode-bp.mp4",
+    "build": "remotion bundle src/index.ts"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.423",
+    "@remotion/compositor-linux-x64-gnu": "^4.0.422",
+    "@remotion/google-fonts": "^4.0.423",
+    "@remotion/transitions": "^4.0.423",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "remotion": "^4.0.423",
+    "zod": "^3.22.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "autoprefixer": "^10.4.24",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,1099 @@
+{
+    "meta": {
+      "title": "Jarvis Mode — 让每个开发者都有自己的 Jarvis",
+      "description": "BP Pitch Video for Jarvis Mode - AI信息压缩引擎",
+      "version": "1.0",
+      "fps": 30,
+      "width": 1920,
+      "height": 1080,
+      "totalDurationInFrames": 5400,
+      "totalDurationInSeconds": 180,
+      "language": "zh-CN",
+      "style": {
+        "theme": "dark-tech",
+        "backgroundColor": "#0a0a0f",
+        "primaryColor": "#6366f1",
+        "secondaryColor": "#8b5cf6",
+        "accentColor": "#06b6d4",
+        "successColor": "#22c55e",
+        "warningColor": "#f59e0b",
+        "textColor": "#f1f5f9",
+        "mutedColor": "#64748b",
+        "gradientPrimary": "linear-gradient(135deg, #6366f1, #8b5cf6)",
+        "gradientBackground": "linear-gradient(180deg, #0a0a0f 0%, #1a1a2e 100%)",
+        "fontFamily": {
+          "title": "Inter, sans-serif",
+          "body": "Inter, sans-serif",
+          "mono": "JetBrains Mono, monospace",
+          "chinese": "Noto Sans SC, sans-serif"
+        }
+      }
+    },
+  
+    "scenes": [
+      {
+        "id": "scene-01-hook",
+        "type": "narrative-scenario",
+        "title": "Hook: 一个场景",
+        "startFrame": 0,
+        "durationInFrames": 540,
+        "durationInSeconds": 18,
+        "transition": {
+          "in": "fade",
+          "out": "fade",
+          "durationInFrames": 15
+        },
+        "segments": [
+          {
+            "id": "hook-time",
+            "type": "text-reveal",
+            "startFrame": 0,
+            "durationInFrames": 90,
+            "content": {
+              "text": "早上 8:15",
+              "fontSize": 120,
+              "fontWeight": 700,
+              "color": "#f1f5f9",
+              "position": "center"
+            },
+            "animation": {
+              "type": "typewriter",
+              "speed": "fast"
+            }
+          },
+          {
+            "id": "hook-persona",
+            "type": "scene-description",
+            "startFrame": 90,
+            "durationInFrames": 120,
+            "content": {
+              "icon": "👓",
+              "headline": "小林戴着 AR 眼镜出门",
+              "subtext": "步行去地铁站",
+              "fontSize": 48
+            },
+            "animation": {
+              "type": "slide-up-fade"
+            }
+          },
+          {
+            "id": "hook-terminal",
+            "type": "terminal-simulation",
+            "startFrame": 210,
+            "durationInFrames": 180,
+            "content": {
+              "title": "Claude Code — JWT迁移方案",
+              "lines": [
+                { "type": "prompt", "text": "$ claude code --plan jwt-migration" },
+                { "type": "output", "text": "✅ 方案已生成：7步实施计划" },
+                { "type": "output", "text": "📋 包含：数据库变更 · 中间件重构 · 部署策略" },
+                { "type": "output", "text": "❓ 需要2个决策等待审批..." }
+              ]
+            },
+            "animation": {
+              "type": "typewriter-lines",
+              "lineDelay": 20
+            }
+          },
+          {
+            "id": "hook-hud",
+            "type": "ar-hud-mockup",
+            "startFrame": 390,
+            "durationInFrames": 120,
+            "content": {
+              "hudLines": [
+                "🔧 JWT迁移 (7步)",
+                "❓ 决策 1/2: Token存储",
+                "  A: Cookie (安全/CORS复杂)",
+                "  B: LocalStorage (简单/XSS风险)"
+              ],
+              "voiceResponse": "\"Cookie.\"",
+              "result": "✅ 全程2分钟，甚至没有掏出手机"
+            },
+            "animation": {
+              "type": "hud-scan-reveal",
+              "glowColor": "#6366f1"
+            }
+          },
+          {
+            "id": "hook-punchline",
+            "type": "title-card",
+            "startFrame": 480,
+            "durationInFrames": 60,
+            "content": {
+              "text": "这就是 Jarvis Mode",
+              "fontSize": 80,
+              "gradient": true
+            },
+            "animation": {
+              "type": "scale-spring",
+              "config": { "damping": 12, "stiffness": 100 }
+            }
+          }
+        ]
+      },
+  
+      {
+        "id": "scene-02-problem",
+        "type": "problem-statement",
+        "title": "痛点：AI很强，但被屏幕困住了",
+        "startFrame": 540,
+        "durationInFrames": 540,
+        "durationInSeconds": 18,
+        "transition": {
+          "in": "slide-left",
+          "out": "fade",
+          "durationInFrames": 15
+        },
+        "segments": [
+          {
+            "id": "problem-title",
+            "type": "section-header",
+            "startFrame": 0,
+            "durationInFrames": 60,
+            "content": {
+              "label": "THE PROBLEM",
+              "title": "AI 的输出悖论",
+              "subtitle": "AI越强大，越依赖屏幕交互"
+            },
+            "animation": {
+              "type": "slide-up-stagger"
+            }
+          },
+          {
+            "id": "problem-stats",
+            "type": "stat-cards",
+            "startFrame": 60,
+            "durationInFrames": 180,
+            "content": {
+              "cards": [
+                {
+                  "icon": "🤖",
+                  "value": "$73.7亿",
+                  "label": "AI编程助手市场规模",
+                  "source": "2025"
+                },
+                {
+                  "icon": "💻",
+                  "value": "46%",
+                  "label": "GitHub Copilot 生成的代码占比",
+                  "source": "GitHub"
+                },
+                {
+                  "icon": "⏰",
+                  "value": "30-40%",
+                  "label": "开发者每天不在屏幕前的时间",
+                  "source": "碎片时间"
+                }
+              ]
+            },
+            "animation": {
+              "type": "cards-stagger-in",
+              "staggerDelay": 30,
+              "numberAnimation": "count-up"
+            }
+          },
+          {
+            "id": "problem-comparison",
+            "type": "comparison-table",
+            "startFrame": 240,
+            "durationInFrames": 180,
+            "content": {
+              "title": "信息压缩层的缺失",
+              "columns": ["场景", "屏幕交互", "语音+AR"],
+              "rows": [
+                ["审批代码方案", "20分钟阅读", "2分钟语音"],
+                ["查看CI结果", "打开浏览器→找PR→查看", "\"构建通过，0失败\""],
+                ["回应技术选型", "切窗口→理解→回复", "听取→一句话回复"]
+              ],
+              "highlightColumn": 2
+            },
+            "animation": {
+              "type": "table-row-slide-in",
+              "rowDelay": 25
+            }
+          },
+          {
+            "id": "problem-hardware",
+            "type": "text-with-stats",
+            "startFrame": 420,
+            "durationInFrames": 120,
+            "content": {
+              "headline": "硬件已就绪，软件在等待",
+              "stats": [
+                { "value": "$45.9亿", "label": "AI智能眼镜市场 (2035)" },
+                { "value": "+110%", "label": "AR眼镜出货量同比增长" }
+              ],
+              "punchline": "能在 AR 上运行的 AI决策交互 软件，几乎不存在"
+            },
+            "animation": {
+              "type": "fade-in-stats",
+              "numberAnimation": "count-up"
+            }
+          }
+        ]
+      },
+  
+      {
+        "id": "scene-03-solution",
+        "type": "solution-reveal",
+        "title": "解决方案：Jarvis Triage",
+        "startFrame": 1080,
+        "durationInFrames": 480,
+        "durationInSeconds": 16,
+        "transition": {
+          "in": "zoom-in",
+          "out": "fade",
+          "durationInFrames": 20
+        },
+        "segments": [
+          {
+            "id": "solution-title",
+            "type": "hero-title",
+            "startFrame": 0,
+            "durationInFrames": 90,
+            "content": {
+              "label": "THE SOLUTION",
+              "title": "Jarvis Triage",
+              "subtitle": "AI 的信息压缩引擎",
+              "tagline": "将复杂AI输出 → 语音 + AR HUD"
+            },
+            "animation": {
+              "type": "scale-spring-stagger"
+            }
+          },
+          {
+            "id": "solution-flow",
+            "type": "flow-diagram",
+            "startFrame": 90,
+            "durationInFrames": 180,
+            "content": {
+              "nodes": [
+                {
+                  "id": "input",
+                  "label": "AI Agent 输出",
+                  "sublabel": "Claude Code / CI / 代码审查",
+                  "icon": "🤖",
+                  "position": { "x": 960, "y": 150 }
+                },
+                {
+                  "id": "triage",
+                  "label": "Jarvis Triage",
+                  "sublabel": "分级 → 压缩 → 决策提取",
+                  "icon": "⚡",
+                  "position": { "x": 960, "y": 450 },
+                  "highlight": true
+                },
+                {
+                  "id": "voice",
+                  "label": "🔊 语音 ≤30秒",
+                  "position": { "x": 660, "y": 750 }
+                },
+                {
+                  "id": "hud",
+                  "label": "📱 HUD ≤4行",
+                  "position": { "x": 1260, "y": 750 }
+                }
+              ],
+              "connections": [
+                { "from": "input", "to": "triage" },
+                { "from": "triage", "to": "voice" },
+                { "from": "triage", "to": "hud" }
+              ]
+            },
+            "animation": {
+              "type": "flow-draw-progressive",
+              "nodeDelay": 30,
+              "connectionAnimation": "dash-flow"
+            }
+          },
+          {
+            "id": "solution-triage-levels",
+            "type": "triage-levels",
+            "startFrame": 270,
+            "durationInFrames": 210,
+            "content": {
+              "title": "五级分诊系统",
+              "levels": [
+                {
+                  "level": 0,
+                  "name": "静默",
+                  "color": "#334155",
+                  "description": "纯执行结果",
+                  "action": "不输出"
+                },
+                {
+                  "level": 1,
+                  "name": "通知",
+                  "color": "#06b6d4",
+                  "description": "应知晓，无需行动",
+                  "action": "1行HUD + 1句语音"
+                },
+                {
+                  "level": 2,
+                  "name": "快速决策",
+                  "color": "#6366f1",
+                  "description": "2-3个选项",
+                  "action": "2-3行HUD + 简短语音"
+                },
+                {
+                  "level": 3,
+                  "name": "信息决策",
+                  "color": "#8b5cf6",
+                  "description": "需要上下文",
+                  "action": "3-4行HUD + 30秒简报"
+                },
+                {
+                  "level": 4,
+                  "name": "方案审批",
+                  "color": "#f59e0b",
+                  "description": "完整方案审批",
+                  "action": "结构化串行审批流",
+                  "highlight": true
+                }
+              ]
+            },
+            "animation": {
+              "type": "levels-cascade",
+              "direction": "top-to-bottom",
+              "levelDelay": 25,
+              "barGrow": true
+            }
+          }
+        ]
+      },
+  
+      {
+        "id": "scene-04-how-it-works",
+        "type": "product-demo",
+        "title": "杀手级功能：Level 4 串行决策流",
+        "startFrame": 1560,
+        "durationInFrames": 540,
+        "durationInSeconds": 18,
+        "transition": {
+          "in": "slide-up",
+          "out": "fade",
+          "durationInFrames": 15
+        },
+        "segments": [
+          {
+            "id": "demo-title",
+            "type": "section-header",
+            "startFrame": 0,
+            "durationInFrames": 60,
+            "content": {
+              "label": "HOW IT WORKS",
+              "title": "Level 4 串行决策流",
+              "subtitle": "用户在走路，一次一个决策"
+            }
+          },
+          {
+            "id": "demo-steps",
+            "type": "step-by-step",
+            "startFrame": 60,
+            "durationInFrames": 360,
+            "content": {
+              "steps": [
+                {
+                  "number": 1,
+                  "title": "结构提取",
+                  "icon": "🔍",
+                  "details": [
+                    "识别方案总步骤数",
+                    "分析步骤间依赖",
+                    "每步压缩为一句话"
+                  ]
+                },
+                {
+                  "number": 2,
+                  "title": "决策点提取",
+                  "icon": "❓",
+                  "details": [
+                    "找出需要选择的步骤",
+                    "生成2-3个选项",
+                    "标注核心差异"
+                  ]
+                },
+                {
+                  "number": 3,
+                  "title": "风险识别",
+                  "icon": "⚠️",
+                  "details": [
+                    "标记破坏性操作",
+                    "标记前置条件",
+                    "标记不可逆操作"
+                  ]
+                },
+                {
+                  "number": 4,
+                  "title": "串行审批",
+                  "icon": "✅",
+                  "details": [
+                    "一次一个决策",
+                    "语音回答自动推进",
+                    "风险摘要+最终确认"
+                  ],
+                  "highlight": true
+                }
+              ]
+            },
+            "animation": {
+              "type": "steps-progressive-reveal",
+              "stepDuration": 90,
+              "connectorAnimation": "dash-draw"
+            }
+          },
+          {
+            "id": "demo-tech-highlight",
+            "type": "tech-badge",
+            "startFrame": 420,
+            "durationInFrames": 120,
+            "content": {
+              "badge": "纯 Prompt 驱动",
+              "headline": "零代码 · 即插即用",
+              "points": [
+                "一行命令安装到 OpenClaw",
+                "随AI模型升级自动增强",
+                "社区可贡献改进"
+              ],
+              "codeSnippet": "ln -s /path/to/jarvis-triage ~/.openclaw/skills/"
+            },
+            "animation": {
+              "type": "code-typewriter-with-badge"
+            }
+          }
+        ]
+      },
+  
+      {
+        "id": "scene-05-ecosystem",
+        "type": "ecosystem-position",
+        "title": "生态位：OpenClaw 的感知层",
+        "startFrame": 2100,
+        "durationInFrames": 480,
+        "durationInSeconds": 16,
+        "transition": {
+          "in": "fade",
+          "out": "fade",
+          "durationInFrames": 15
+        },
+        "segments": [
+          {
+            "id": "ecosystem-openclaw",
+            "type": "platform-intro",
+            "startFrame": 0,
+            "durationInFrames": 120,
+            "content": {
+              "logo": "OpenClaw",
+              "tagline": "2026年最火的开源AI Agent",
+              "stats": [
+                { "value": "145K+", "label": "GitHub Stars" },
+                { "value": "20K+", "label": "Forks" },
+                { "value": "50+", "label": "集成通道" }
+              ]
+            },
+            "animation": {
+              "type": "logo-reveal-with-stats",
+              "numberAnimation": "count-up"
+            }
+          },
+          {
+            "id": "ecosystem-architecture",
+            "type": "layered-architecture",
+            "startFrame": 120,
+            "durationInFrames": 240,
+            "content": {
+              "title": "Jarvis Mode 在 OpenClaw 中的位置",
+              "layers": [
+                {
+                  "name": "AI Models",
+                  "items": ["Claude Code", "GPT-4o", "Gemini", "其他模型"],
+                  "color": "#334155"
+                },
+                {
+                  "name": "Jarvis Triage — 信息压缩层",
+                  "items": ["分诊 & 压缩"],
+                  "color": "#6366f1",
+                  "highlight": true
+                },
+                {
+                  "name": "Output",
+                  "items": ["Voice Engine (TTS)", "AR HUD (G1/BLE)"],
+                  "color": "#8b5cf6"
+                },
+                {
+                  "name": "Channels",
+                  "items": ["WhatsApp", "Telegram", "Slack", "50+ 集成"],
+                  "color": "#334155"
+                }
+              ]
+            },
+            "animation": {
+              "type": "layers-build-up",
+              "layerDelay": 40,
+              "highlightPulse": true
+            }
+          },
+          {
+            "id": "ecosystem-advantages",
+            "type": "advantage-grid",
+            "startFrame": 360,
+            "durationInFrames": 120,
+            "content": {
+              "items": [
+                { "icon": "📖", "label": "开源 MIT", "detail": "社区驱动" },
+                { "icon": "🔗", "label": "50+ 集成", "detail": "全渠道覆盖" },
+                { "icon": "🔄", "label": "模型无关", "detail": "通用适用" },
+                { "icon": "👥", "label": "145K Stars", "detail": "庞大社区" }
+              ]
+            },
+            "animation": {
+              "type": "grid-pop-in",
+              "staggerDelay": 15
+            }
+          }
+        ]
+      },
+  
+      {
+        "id": "scene-06-market",
+        "type": "market-opportunity",
+        "title": "市场与机会",
+        "startFrame": 2580,
+        "durationInFrames": 540,
+        "durationInSeconds": 18,
+        "transition": {
+          "in": "zoom-in",
+          "out": "fade",
+          "durationInFrames": 15
+        },
+        "segments": [
+          {
+            "id": "market-title",
+            "type": "section-header",
+            "startFrame": 0,
+            "durationInFrames": 60,
+            "content": {
+              "label": "MARKET",
+              "title": "三个正在爆发的市场交汇",
+              "subtitle": "没有其他产品同时覆盖这三个领域"
+            }
+          },
+          {
+            "id": "market-venn",
+            "type": "venn-diagram",
+            "startFrame": 60,
+            "durationInFrames": 240,
+            "content": {
+              "circles": [
+                {
+                  "label": "AI Agent 市场",
+                  "value": "$78.4亿",
+                  "growth": "CAGR 46.3%",
+                  "color": "#6366f1",
+                  "position": "top"
+                },
+                {
+                  "label": "语音AI市场",
+                  "value": "$183.9亿",
+                  "growth": "CAGR 22.4%",
+                  "color": "#06b6d4",
+                  "position": "bottom-left"
+                },
+                {
+                  "label": "AR智能眼镜市场",
+                  "value": "$24.6亿",
+                  "growth": "CAGR 24.2%",
+                  "color": "#8b5cf6",
+                  "position": "bottom-right"
+                }
+              ],
+              "center": {
+                "label": "★ Jarvis Mode ★",
+                "color": "#f59e0b"
+              }
+            },
+            "animation": {
+              "type": "venn-circles-expand",
+              "circleDelay": 40,
+              "centerReveal": "pulse-glow",
+              "numberAnimation": "count-up"
+            }
+          },
+          {
+            "id": "market-timing",
+            "type": "timing-signals",
+            "startFrame": 300,
+            "durationInFrames": 150,
+            "content": {
+              "title": "为什么是现在？",
+              "signals": [
+                {
+                  "icon": "🚀",
+                  "title": "AI Agent 成熟",
+                  "detail": "Claude Code 5个月 $4亿 ARR"
+                },
+                {
+                  "icon": "🎙️",
+                  "title": "语音AI突破",
+                  "detail": "对话延迟 <100ms"
+                },
+                {
+                  "icon": "👓",
+                  "title": "AR眼镜平民化",
+                  "detail": "Even G1 日常佩戴可行"
+                }
+              ]
+            },
+            "animation": {
+              "type": "signals-slide-in",
+              "staggerDelay": 30
+            }
+          },
+          {
+            "id": "market-users",
+            "type": "user-personas",
+            "startFrame": 450,
+            "durationInFrames": 90,
+            "content": {
+              "personas": [
+                { "icon": "👨‍💻", "label": "技术创始人", "scale": "百万级" },
+                { "icon": "🌍", "label": "远程开发者", "scale": "千万级" },
+                { "icon": "🔔", "label": "On-Call工程师", "scale": "百万级" },
+                { "icon": "👓", "label": "AR早期采用者", "scale": "快速增长" }
+              ]
+            },
+            "animation": {
+              "type": "personas-pop-in",
+              "staggerDelay": 15
+            }
+          }
+        ]
+      },
+  
+      {
+        "id": "scene-07-roadmap",
+        "type": "product-roadmap",
+        "title": "产品路线图",
+        "startFrame": 3120,
+        "durationInFrames": 450,
+        "durationInSeconds": 15,
+        "transition": {
+          "in": "slide-left",
+          "out": "fade",
+          "durationInFrames": 15
+        },
+        "segments": [
+          {
+            "id": "roadmap-title",
+            "type": "section-header",
+            "startFrame": 0,
+            "durationInFrames": 60,
+            "content": {
+              "label": "ROADMAP",
+              "title": "产品路线图",
+              "subtitle": "从核心分诊到全栈开源"
+            }
+          },
+          {
+            "id": "roadmap-timeline",
+            "type": "timeline",
+            "startFrame": 60,
+            "durationInFrames": 300,
+            "content": {
+              "phases": [
+                {
+                  "id": "phase-0",
+                  "label": "Phase 0",
+                  "time": "2026 Q1",
+                  "status": "done",
+                  "title": "核心分诊逻辑",
+                  "items": ["五级分诊系统", "Level 4审批流", "中英双语", "Prompt驱动"],
+                  "color": "#22c55e"
+                },
+                {
+                  "id": "phase-1",
+                  "label": "Phase 1",
+                  "time": "2026 Q2",
+                  "status": "next",
+                  "title": "语音集成",
+                  "items": ["Voice对接", "TTS合成", "语音识别", "延迟<100ms"],
+                  "color": "#6366f1"
+                },
+                {
+                  "id": "phase-2",
+                  "label": "Phase 2",
+                  "time": "2026 Q3-Q4",
+                  "status": "planned",
+                  "title": "AR HUD集成",
+                  "items": ["Even G1 BLE", "AugmentOS SDK", "HUD布局优化"],
+                  "color": "#8b5cf6"
+                },
+                {
+                  "id": "phase-3",
+                  "label": "Phase 3",
+                  "time": "2027+",
+                  "status": "vision",
+                  "title": "全栈开源",
+                  "items": ["完整SDK", "一键部署", "社区插件生态"],
+                  "color": "#06b6d4"
+                }
+              ]
+            },
+            "animation": {
+              "type": "timeline-progressive-draw",
+              "phaseDelay": 60,
+              "lineAnimation": "dash-grow",
+              "nodeAnimation": "pop-in"
+            }
+          },
+          {
+            "id": "roadmap-milestones",
+            "type": "milestone-cards",
+            "startFrame": 360,
+            "durationInFrames": 90,
+            "content": {
+              "milestones": [
+                { "label": "MVP验证", "metric": "审批成功率 >90%" },
+                { "label": "语音闭环", "metric": "端到端延迟 <3秒" },
+                { "label": "AR原型", "metric": "步行中完成审批" },
+                { "label": "社区采纳", "metric": "日均使用 >100次" }
+              ]
+            },
+            "animation": {
+              "type": "cards-slide-up",
+              "staggerDelay": 15
+            }
+          }
+        ]
+      },
+  
+      {
+        "id": "scene-08-business-model",
+        "type": "business-model",
+        "title": "商业模式",
+        "startFrame": 3570,
+        "durationInFrames": 420,
+        "durationInSeconds": 14,
+        "transition": {
+          "in": "fade",
+          "out": "fade",
+          "durationInFrames": 15
+        },
+        "segments": [
+          {
+            "id": "biz-title",
+            "type": "section-header",
+            "startFrame": 0,
+            "durationInFrames": 60,
+            "content": {
+              "label": "BUSINESS MODEL",
+              "title": "混合路径商业模式",
+              "subtitle": "从纯开源到 SaaS 到硬件合作"
+            }
+          },
+          {
+            "id": "biz-phases",
+            "type": "progression-chart",
+            "startFrame": 60,
+            "durationInFrames": 180,
+            "content": {
+              "phases": [
+                {
+                  "phase": "Phase 0-1",
+                  "strategy": "纯开源",
+                  "goal": "建立社区和口碑",
+                  "icon": "🌱",
+                  "color": "#22c55e"
+                },
+                {
+                  "phase": "Phase 2",
+                  "strategy": "SaaS增值",
+                  "goal": "语音+AR云端服务收费",
+                  "icon": "📈",
+                  "color": "#6366f1"
+                },
+                {
+                  "phase": "Phase 3+",
+                  "strategy": "硬件合作",
+                  "goal": "AR生态深度绑定",
+                  "icon": "🚀",
+                  "color": "#f59e0b"
+                }
+              ]
+            },
+            "animation": {
+              "type": "progression-arrow-flow",
+              "phaseDelay": 45
+            }
+          },
+          {
+            "id": "biz-pricing",
+            "type": "pricing-tiers",
+            "startFrame": 240,
+            "durationInFrames": 180,
+            "content": {
+              "tiers": [
+                {
+                  "name": "Free",
+                  "price": "免费",
+                  "feature": "核心分诊（本地运行）",
+                  "color": "#64748b"
+                },
+                {
+                  "name": "Pro",
+                  "price": "$9.9/月",
+                  "feature": "云端托管 + 语音 + 分析",
+                  "color": "#6366f1",
+                  "highlight": true
+                },
+                {
+                  "name": "Team",
+                  "price": "$29.9/人/月",
+                  "feature": "团队协作 + 审批流转",
+                  "color": "#8b5cf6"
+                },
+                {
+                  "name": "Enterprise",
+                  "price": "定制",
+                  "feature": "私有部署 + 定制规则",
+                  "color": "#f59e0b"
+                }
+              ]
+            },
+            "animation": {
+              "type": "tiers-grow-up",
+              "staggerDelay": 20,
+              "highlightPulse": true
+            }
+          }
+        ]
+      },
+  
+      {
+        "id": "scene-09-competition",
+        "type": "competitive-analysis",
+        "title": "竞争分析",
+        "startFrame": 3990,
+        "durationInFrames": 420,
+        "durationInSeconds": 14,
+        "transition": {
+          "in": "slide-right",
+          "out": "fade",
+          "durationInFrames": 15
+        },
+        "segments": [
+          {
+            "id": "comp-title",
+            "type": "section-header",
+            "startFrame": 0,
+            "durationInFrames": 60,
+            "content": {
+              "label": "COMPETITION",
+              "title": "为什么现有方案不够？"
+            }
+          },
+          {
+            "id": "comp-matrix",
+            "type": "comparison-matrix",
+            "startFrame": 60,
+            "durationInFrames": 210,
+            "content": {
+              "competitors": [
+                {
+                  "name": "GitHub Copilot",
+                  "does": "IDE内AI对话",
+                  "missing": "绑定屏幕",
+                  "icon": "🔧"
+                },
+                {
+                  "name": "Siri / Assistant",
+                  "does": "通用语音助手",
+                  "missing": "不理解代码",
+                  "icon": "🗣️"
+                },
+                {
+                  "name": "Slack Bot",
+                  "does": "消息通道",
+                  "missing": "信息未压缩",
+                  "icon": "💬"
+                },
+                {
+                  "name": "Cursor",
+                  "does": "AI编程编辑器",
+                  "missing": "完全桌面端",
+                  "icon": "⌨️"
+                }
+              ],
+              "ourProduct": {
+                "name": "Jarvis Triage",
+                "advantage": "AI输出 → 语音+AR 交付",
+                "icon": "⚡"
+              }
+            },
+            "animation": {
+              "type": "matrix-row-reveal",
+              "rowDelay": 30,
+              "highlightOurs": true
+            }
+          },
+          {
+            "id": "comp-moats",
+            "type": "moat-icons",
+            "startFrame": 270,
+            "durationInFrames": 150,
+            "content": {
+              "title": "四重护城河",
+              "moats": [
+                { "icon": "🏗️", "label": "信息设计壁垒", "detail": "五级分诊+串行决策" },
+                { "icon": "🔗", "label": "OpenClaw生态", "detail": "145K Stars网络效应" },
+                { "icon": "🧠", "label": "Prompt积累", "detail": "真实场景验证" },
+                { "icon": "🇨🇳", "label": "中文优先", "detail": "被忽视的市场" }
+              ]
+            },
+            "animation": {
+              "type": "moats-shield-reveal",
+              "staggerDelay": 25
+            }
+          }
+        ]
+      },
+  
+      {
+        "id": "scene-10-vision",
+        "type": "closing-vision",
+        "title": "愿景：让AI从屏幕中解放出来",
+        "startFrame": 4410,
+        "durationInFrames": 540,
+        "durationInSeconds": 18,
+        "transition": {
+          "in": "zoom-in",
+          "out": "fade-to-black",
+          "durationInFrames": 30
+        },
+        "segments": [
+          {
+            "id": "vision-convergence",
+            "type": "convergence-visual",
+            "startFrame": 0,
+            "durationInFrames": 180,
+            "content": {
+              "title": "历史性的交汇点",
+              "forces": [
+                { "label": "AI Agent", "emoji": "🤖", "description": "足够聪明" },
+                { "label": "语音AI", "emoji": "🎙️", "description": "足够自然" },
+                { "label": "AR设备", "emoji": "👓", "description": "足够轻便" }
+              ],
+              "connector": {
+                "label": "Jarvis Mode",
+                "description": "缺少的连接器"
+              }
+            },
+            "animation": {
+              "type": "three-forces-converge",
+              "convergeDuration": 120,
+              "connectorReveal": "glow-pulse"
+            }
+          },
+          {
+            "id": "vision-quote",
+            "type": "quote-card",
+            "startFrame": 180,
+            "durationInFrames": 180,
+            "content": {
+              "quote": "不是盯着屏幕等AI，而是AI跟着你走，在你需要的时刻，用最少的信息，帮你做最关键的决策。",
+              "style": "hero"
+            },
+            "animation": {
+              "type": "text-word-by-word",
+              "wordDelay": 4,
+              "glowOnComplete": true
+            }
+          },
+          {
+            "id": "vision-cta",
+            "type": "call-to-action",
+            "startFrame": 360,
+            "durationInFrames": 120,
+            "content": {
+              "title": "Jarvis Mode",
+              "tagline": "开源 · 语音优先 · AR原生",
+              "cta": "github.com/jarvis-mode",
+              "badges": ["MIT License", "OpenClaw Skill", "中英双语"]
+            },
+            "animation": {
+              "type": "cta-final-reveal",
+              "logoAnimation": "scale-spring",
+              "badgesAnimation": "fade-in-stagger"
+            }
+          },
+          {
+            "id": "vision-end",
+            "type": "end-card",
+            "startFrame": 480,
+            "durationInFrames": 60,
+            "content": {
+              "text": "Walk and Code, Walk and Decide",
+              "subtitle": "无需屏幕的AI交互时代"
+            },
+            "animation": {
+              "type": "fade-out-with-glow"
+            }
+          }
+        ]
+      }
+    ],
+  
+    "globalAnimationDefaults": {
+      "textReveal": {
+        "type": "slide-up-fade",
+        "duration": 20,
+        "easing": "easeOutCubic"
+      },
+      "numberCountUp": {
+        "duration": 45,
+        "easing": "easeOutExpo"
+      },
+      "cardAppear": {
+        "type": "scale-spring",
+        "damping": 15,
+        "stiffness": 120
+      },
+      "sectionTransition": {
+        "type": "fade",
+        "duration": 15
+      }
+    },
+  
+    "audioConfig": {
+      "backgroundMusic": {
+        "enabled": true,
+        "style": "ambient-tech",
+        "volume": 0.15,
+        "fadeIn": 60,
+        "fadeOut": 90,
+        "suggestion": "使用 ambient electronic / minimal techno 背景音乐，节奏平稳，不喧宾夺主"
+      },
+      "soundEffects": {
+        "enabled": true,
+        "events": {
+          "stat-reveal": "subtle-whoosh",
+          "decision-confirm": "soft-chime",
+          "section-transition": "gentle-swoosh",
+          "terminal-typing": "soft-keyboard"
+        }
+      },
+      "voiceover": {
+        "enabled": false,
+        "note": "如需配音，建议使用 MiniMax TTS 或 ElevenLabs 中文语音，语速适中偏快"
+      }
+    },
+  
+    "renderConfig": {
+      "codec": "h264",
+      "pixelFormat": "yuv420p",
+      "imageFormat": "jpeg",
+      "quality": 90,
+      "outputFile": "jarvis-mode-bp.mp4"
+    }
+  }
